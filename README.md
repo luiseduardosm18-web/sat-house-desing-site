@@ -1,15 +1,15 @@
-# TED System
+# Sat House Design
 
-> Tecnologia que evolui com o seu negócio.
+> Transformando idéias em  impacto visual.
 
 ## Sobre a Empresa
-Desenvolver soluções de software personalizadas, seguras e escaláveis que simplifiquem processos, aumentem a produtividade e impulsionem o crescimento dos nossos clientes.
+Criar layouts modernos, funcionais e atrativos, ajudando empresas a terem uma presença digital profissional. 
 
 ## Localização
-- **Endereço:** Rua Coronel Simplício, 250, Sala 12
-- **Local:** Centro, Piripiri, PI - CEP 64260-000
+- **Endereço:** R. Leônidas Melo, 713
+- **Local:** Centro Piripiri - PI - 64260-000
 
 ## Equipe
-- **Wanderson de Vasconcelos** — CEO e Engenheiro de Software
-- **Sheldon Cooper** — Especialista Full Stack
-- **Amy Farrah Fowler** — Especialista em Bancos de Dados
+- **Luís Henrique de Souza Ananias** — Desenvolvedor Front-end e Web Designer (CEO).
+- **Luís Eduardo dos Santos Miranda** — Desenvolvedor Back-end Administrador de Banco de Dados
+- **Silvio Santos Farmy Aura** — DevOps e arquiteto de Software.

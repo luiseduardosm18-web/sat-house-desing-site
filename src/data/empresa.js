@@ -1,46 +1,45 @@
 export const empresa = {
-  nome: "TED System",
-  slogan: "Tecnologia que evolui com o seu negócio.",
+  nome: "Sat House Design",
+  slogan: "Transformando idéias em  impacto visual",
   historia:
-    "Fundada em 2018 na cidade de Piripiri, no Piauí, a TED System nasceu do sonho do engenheiro de software Wanderson de Vasconcelos de aproximar a tecnologia de qualidade das pequenas e médias empresas do interior do Nordeste. O que começou como um projeto de freelancer, desenvolvendo sistemas de gestão para comércios locais, cresceu com a chegada de Sheldon Cooper, especialista em desenvolvimento Full Stack, e de Amy Farrah Fowler, responsável por estruturar e proteger os bancos de dados dos clientes. Hoje, a TED System é uma software house reconhecida pela entrega de soluções sob medida, com foco em qualidade de código, segurança da informação e atendimento próximo aos clientes.",
+    "A Sat House Design surgiu com o objetivo de criar layouts modernos e funcionais para sites. A empresa une criatividade e tecnologia para desenvolver páginas bonitas, organizadas e fáceis de usar. O nome “Sat House” representa um espaço de criação e ideias, enquanto “Design” representa o foco da empresa no desenvolvimento visual de sites. A Sat House Design busca ajudar empresas e empreendedores a terem uma presença digital profissional e atrativa.",
   missao:
-    "Desenvolver soluções de software personalizadas, seguras e escaláveis que simplifiquem processos, aumentem a produtividade e impulsionem o crescimento dos nossos clientes.",
+    "Criar layouts modernos, funcionais e atrativos, ajudando empresas a terem uma presença digital profissional.",
   visao:
-    "Ser referência nacional em desenvolvimento de software sob medida até 2030, reconhecida pela excelência técnica, pela inovação constante e pelo impacto positivo gerado nos negócios que atendemos.",
+    "Ser reconhecida pela criatividade e qualidade na criação de designs para sites, tornando-se referência no mercado digital.",
   valores: [
   {
-    titulo: "Qualidade em cada entrega",
-    descricao: "Buscamos excelência em cada etapa, desenvolvendo soluções eficientes, confiáveis e preparadas para evoluir."
+    titulo: "Qualidade",
+    descricao: "Desenvolver projetos com atenção aos detalhes, buscando sempre entregar resultados que atendam às expectativas dos clientes."
   },
   {
-  titulo: "Mentalidade de dono",
-  descricao: "Agimos com iniciativa, dedicação e senso de responsabilidade, tratando cada desafio como uma oportunidade de fazer a diferença."
+  titulo: "Profissionalismo",
+  descricao: "Atuar com responsabilidade, ética e respeito, mantendo uma postura séria e transparente em todos os trabalhos."
 },
   {
-    titulo: "Compromisso com resultados",
-    descricao: "Entendemos os desafios de cada negócio e trabalhamos para transformar necessidades em soluções que geram valor."
+    titulo: "Criatividade",
+    descricao: "Desenvolver ideias originais e inovadoras, transformando conceitos em soluções visuais únicas e marcantes."
   },
   {
-    titulo: "Evolução contínua",
-    descricao: "Estamos sempre aprendendo, aprimorando nossas práticas e explorando novas possibilidades para construir o futuro."
+    titulo: "Compromisso",
+    descricao: "Cumprir prazos, respeitar acordos e dedicar-se a cada projeto, garantindo a satisfação e a confiança dos clientes."
   },
   {
-    titulo: "Colaboração e confiança",
-    descricao: "Valorizamos relações transparentes, o trabalho em equipe e parcerias construídas com respeito e confiança."
+    titulo: "Identidade",
+    descricao: "Valorizar a originalidade e criar designs que transmitam a essência de cada marca."
   },
   {
-    titulo: "Responsabilidade e segurança",
-    descricao: "Agimos com ética e responsabilidade, priorizando a segurança, a sustentabilidade e a qualidade em nossas decisões."
+    titulo: "Inovação",
+    descricao: "Acompanhar tendências e explorar novas possibilidades no design."
   }
 ],
   publicoAlvo:
-    "Pequenas e médias empresas (PMEs), startups e profissionais autônomos de diversos segmentos, como comércio, saúde, educação e serviços, que precisam de sistemas web, aplicativos e soluções de gestão personalizadas, além de organizações que buscam modernizar sistemas legados ou melhorar a gestão e a segurança de seus dados.",
+    "Empresas, empreendedores, pequenas empresas e profissionais que precisam de sites modernos.",
   contato: {
-    email: "contato@tedsystem.com.br",
-    telefone: "(86) 3276-0042",
+    email: "contato@sathausedesign.com",
+    telefone: "(+55) 86 99807-4006",
     endereco: {
-      logradouro: "Rua Coronel Simplício, 250",
-      complemento: "Sala 12",
+      logradouro: "R. Leônidas Melo - 713",
       bairro: "Centro",
       cidadeEstado: "Piripiri, PI",
       cep: "64260-000"
@@ -48,32 +47,32 @@ export const empresa = {
   },
   equipe: [
     {
-      nome: "Wanderson de Vasconcelos",
-      cargo: "CEO e Engenheiro de Software",
-      foto: "/images/wanderson.jpg",
-      alt: "Foto de Wanderson de Vasconcelos",
-      descricao: "Fundador da TED System, começou desenvolvendo sistemas de gestão para comércios locais do interior do Nordeste."
+      nome: "Luís Henrique de Souza Ananias",
+      cargo: "Desenvolvedor Front-end e Web Designer (CEO)",
+      foto: "/images/luis.jpg",
+      alt: "Foto de Luis Henrique",
+      descricao: "Responsável por liderar a empresa, gerenciar decisões estratégicas, desenvolver interfaces e páginas web, planejar a identidade visual dos projetos e garantir uma experiência intuitiva, funcional e visualmente atraente para os usuários."
     },
     {
-      nome: "Sheldon Cooper",
-      cargo: "Especialista Full Stack",
+      nome: "Luís Eduardo dos Santos Miranda",
+      cargo: "Desenvolvedor Back-end Administrador de Banco de Dados",
       foto: "/images/sheldon.jpg",
-      alt: "Foto de Sheldon Cooper",
-      descricao: "Especialista em desenvolvimento Full Stack, chegou para ampliar a capacidade de entrega da empresa."
+      alt: "Foto de Luis Eduardo",
+      descricao: "Responsável por desenvolver a lógica e as funcionalidades dos sistemas, gerenciar servidores e bancos de dados, garantir a segurança, integridade e organização das informações, além de otimizar o desempenho das aplicações."
     },
     {
-      nome: "Amy Farrah Fowler",
-      cargo: "Especialista em Bancos de Dados",
+      nome: "Silvio Santos Farmy Aura",
+      cargo: "DevOps e arquiteto de Software",
       foto: "/images/amy.jpg",
-      alt: "Foto de Amy Farrah Fowler",
-      descricao: "Responsável por estruturar e proteger os bancos de dados dos clientes."
+      alt: "Foto de Silvio Farmy Aura",
+      descricao: "Responsável por planejar a arquitetura dos sistemas, definir tecnologias, gerenciar a infraestrutura, automatizar processos e garantir que os softwares sejam desenvolvidos, implantados e executados com eficiência, segurança e qualidade."
       },
       {
-      nome: "Luis Eduardo Santos Miranda",
-      cargo: "apenas Especial",
+      nome: "Rachal Roth ",
+      cargo: "Gerente de Marketing",
       foto: "/images/luis.jpg",
-      alt: "Foto de Luis Eduardo Santos Miranda",
-      descricao: "Responsável por clientes."
+      alt: "Foto de Rachel Roth",
+      descricao: "Responsável por planejar e coordenar estratégias de marketing, fortalecer a identidade da empresa, gerenciar campanhas publicitárias, divulgar serviços e atrair novos clientes, buscando aumentar a visibilidade e o reconhecimento da marca."
 
       
     }
