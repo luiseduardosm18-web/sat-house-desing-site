@@ -73,7 +73,7 @@ import { empresa } from '../data/empresa.js';
 		border-radius: 50%;
 		object-fit: cover;
 		margin-bottom: 1.25rem;
-		border: 4px solid var(--cor-borda);
+		border: 4px solid #000000;
 	}
 
 	.info-membro h3 {
@@ -91,9 +91,16 @@ import { empresa } from '../data/empresa.js';
 		margin-bottom: 1rem;
 	}
 
-	.descricao-membro {
-		font-size: 0.95rem;
-		color: var(--cor-texto-secundario);
-		margin-bottom: 0;
-	}
+	
+:root {
+    --cor-descricao-membro: #000000;
+    --espessura-descricao: 650;
+}
+
+.descricao-membro {
+    font-size: 0.95rem;
+    color: var(--cor-descricao-membro);
+    font-weight: var(--espessura-descricao);
+    margin-bottom: 0;
+}
 </style>
