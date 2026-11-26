@@ -9,8 +9,14 @@ const { destaque } = Astro.props;
 
 <style>
     .cartao {
-        background-color: #fce4c6;
-        border: 1px solid var(--cor-borda);
+        background: linear-gradient(
+            135deg,
+            #05195e 0%,
+            #4964ad 50%,
+            #0e00d6 100%
+        );
+
+        border: 1px solid #334b80;
         border-radius: var(--borda-raio);
         padding: 2rem;
         box-shadow: var(--sombra-cartao);
