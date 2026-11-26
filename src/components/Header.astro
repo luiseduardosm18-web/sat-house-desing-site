@@ -8,11 +8,11 @@ const currentPath = Astro.url.pathname;
 	<div class="faixa-topo"></div>
 	<div class="container cabecalho-container">
 		<a href="/">
-			<img 
-				src="/images/Logo tecnológico azul Sat House Design.png" 
-				alt={`Logotipo da ${empresa.nome}`} 
-				class="logo-img" 
-			/>
+			<img
+              src="/images/logo-sat-house.png"
+              alt="Sat House Design"
+              class="logo-img"
+        />
 		</a>
 
 		<nav class="navegacao">
@@ -48,9 +48,11 @@ const currentPath = Astro.url.pathname;
 	}
 
 	.logo-img {
-      width: 260px;
-      height: auto;
-      object-fit: contain;
+       width: 200px;
+       height: 100px;
+       object-fit: contain;
+       object-position: left center;
+       display: block;
     }
 
 	.navegacao ul {

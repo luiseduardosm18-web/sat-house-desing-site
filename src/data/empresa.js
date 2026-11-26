@@ -49,28 +49,28 @@ export const empresa = {
     {
       nome: "Luís Henrique de Souza Ananias",
       cargo: "Desenvolvedor Front-end e Web Designer (CEO)",
-      foto: "/images/luis.jpg",
+      foto: "/images/saturno.jpg",
       alt: "Foto de Luis Henrique",
       descricao: "Responsável por liderar a empresa, gerenciar decisões estratégicas, desenvolver interfaces e páginas web, planejar a identidade visual dos projetos e garantir uma experiência intuitiva, funcional e visualmente atraente para os usuários."
     },
     {
       nome: "Luís Eduardo dos Santos Miranda",
       cargo: "Desenvolvedor Back-end Administrador de Banco de Dados",
-      foto: "/images/sheldon.jpg",
+      foto: "/images/luis-eduardo.jpg",
       alt: "Foto de Luis Eduardo",
       descricao: "Responsável por desenvolver a lógica e as funcionalidades dos sistemas, gerenciar servidores e bancos de dados, garantir a segurança, integridade e organização das informações, além de otimizar o desempenho das aplicações."
     },
     {
       nome: "Silvio Santos Farmy Aura",
       cargo: "DevOps e arquiteto de Software",
-      foto: "/images/amy.jpg",
+      foto: "/images/silvio.jpg",
       alt: "Foto de Silvio Farmy Aura",
       descricao: "Responsável por planejar a arquitetura dos sistemas, definir tecnologias, gerenciar a infraestrutura, automatizar processos e garantir que os softwares sejam desenvolvidos, implantados e executados com eficiência, segurança e qualidade."
       },
       {
       nome: "Rachal Roth ",
       cargo: "Gerente de Marketing",
-      foto: "/images/luis.jpg",
+      foto: "/images/rachel.jpg",
       alt: "Foto de Rachel Roth",
       descricao: "Responsável por planejar e coordenar estratégias de marketing, fortalecer a identidade da empresa, gerenciar campanhas publicitárias, divulgar serviços e atrair novos clientes, buscando aumentar a visibilidade e o reconhecimento da marca."
 
