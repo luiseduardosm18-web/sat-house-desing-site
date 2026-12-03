@@ -7,7 +7,7 @@ Criar layouts modernos, funcionais e atrativos, ajudando empresas a terem uma pr
 
 ## Localização
 - **Endereço:** R. Leônidas Melo, 713
-- **Local:** Centro Piripiri - PI - 64260-000
+- **Local:** Centro Piripiri  PI  64260-000
 
 ## Equipe
 - **Luís Henrique de Souza Ananias** — Desenvolvedor Front-end e Web Designer (CEO).

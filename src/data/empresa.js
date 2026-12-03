@@ -39,8 +39,8 @@ export const empresa = {
     email: "contato@sathausedesign.com",
     telefone: "(+55) 86 99807-4006",
     endereco: {
-      logradouro: "R. Leônidas Melo - 713",
-      bairro: "Centro",
+      logradouro: "R. Leônidas Melo  713",
+      bairro:"Centro",
       cidadeEstado: "Piripiri, PI",
       cep: "64260-000"
     }
