@@ -29,12 +29,12 @@ import { empresa } from '../data/empresa.js';
 <style>
 	.hero {
 		background: var(--degrade-hero);
-		color: var(--cor-texto-invertido);
+		color: var(--cor-primaria);
 		padding: 6rem 0;
 	}
 
 	.hero h1 {
-		color: var(--cor-texto-invertido);
+		color: var(--cor-primaria);
 		font-size: 3rem;
 		margin-bottom: 1.5rem;
 		line-height: 1.1;
@@ -45,7 +45,15 @@ import { empresa } from '../data/empresa.js';
 		font-size: 1.25rem;
 		max-width: 700px;
 		margin-bottom: 2rem;
-		color: var(--cor-texto-invertido-suave);
+		color: #000000;
+	}
+
+	.hero .btn {
+		background-color: var(--cor-acao);
+	}
+
+	.hero .btn:hover {
+		background-color: #cc0000;
 	}
 
 	.publico h2 {
@@ -55,6 +63,6 @@ import { empresa } from '../data/empresa.js';
 	.texto-publico {
 		margin-bottom: 0;
 		font-size: 1.125rem;
-		color: var(--cor-texto-secundario);
+		color: #000000;
 	}
 </style>
